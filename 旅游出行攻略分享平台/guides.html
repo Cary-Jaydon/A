@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>攻略列表 - 旅行攻略分享平台</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">✈️ 旅行攻略</div>
+                <nav class="nav">
+                    <a href="index.html">首页</a>
+                    <a href="guides.html">攻略</a>
+                    <a href="#destinations">目的地</a>
+                    <a href="#community">社区</a>
+                </nav>
+                <div class="header-actions">
+                    <button class="btn btn-outline" id="loginBtn">登录</button>
+                    <button class="btn btn-primary" id="registerBtn">注册</button>
+                    <button class="btn btn-primary" id="publishBtn">发布攻略</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title" style="text-align: left;">
+                <h2>旅行攻略</h2>
+                <p>发现精彩的旅行故事</p>
+            </div>
+
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label>目的地：</label>
+                    <select>
+                        <option>全部</option>
+                        <option>云南</option>
+                        <option>四川</option>
+                        <option>上海</option>
+                        <option>北京</option>
+                        <option>西藏</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>类型：</label>
+                    <select>
+                        <option>全部</option>
+                        <option>自驾游</option>
+                        <option>自由行</option>
+                        <option>美食之旅</option>
+                        <option>亲子游</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>行程天数：</label>
+                    <select>
+                        <option>全部</option>
+                        <option>1-2天</option>
+                        <option>3-5天</option>
+                        <option>6-10天</option>
+                        <option>10天以上</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>排序：</label>
+                    <select>
+                        <option>最新发布</option>
+                        <option>最多浏览</option>
+                        <option>最多点赞</option>
+                        <option>最多评论</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="guide-grid">
+                <div class="guide-card" onclick="window.location.href='guide-detail.html?id=1'">
+                    <div class="guide-image" style="background-image: url('https://images.unsplash.com/photo-1528164344705-47542687000d?w=800&h=500&fit=crop');"></div>
+                    <div class="guide-content">
+                        <div class="guide-tags">
+                            <span>丽江</span>
+                            <span>5天4晚</span>
+                            <span>自由行</span>
+                        </div>
+                        <h3>丽江深度游：古城、雪山与泸沽湖的完美邂逅</h3>
+                        <div class="guide-author">
+                            <div class="author-avatar">张</div>
+                            <span class="author-name">旅行达人小张</span>
+                        </div>
+                        <div class="guide-stats">
+                            <span>👁️ 12,456</span>
+                            <span>❤️ 2,341</span>
+                            <span>💬 356</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="guide-card" onclick="window.location.href='guide-detail.html?id=2'">
+                    <div class="guide-image" style="background-image: url('https://images.unsplash.com/photo-1555126634-323283e090fa?w=800&h=500&fit=crop');"></div>
+                    <div class="guide-content">
+                        <div class="guide-tags">
+                            <span>成都</span>
+                            <span>美食之旅</span>
+                            <span>3天2晚</span>
+                        </div>
+                        <h3>成都美食地图：从街头小吃到正宗川菜馆</h3>
+                        <div class="guide-author">
+                            <div class="author-avatar">李</div>
+                            <span class="author-name">吃货小李</span>
+                        </div>
+                        <div class="guide-stats">
+                            <span>👁️ 9,876</span>
+                            <span>❤️ 1,892</span>
+                            <span>💬 245</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="guide-card" onclick="window.location.href='guide-detail.html?id=3'">
+                    <div class="guide-image" style="background-image: url('https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2?w=800&h=500&fit=crop');"></div>
+                    <div class="guide-content">
+                        <div class="guide-tags">
+                            <span>上海</span>
+                            <span>都市游</span>
+                            <span>周末游</span>
+                        </div>
+                        <h3>上海周末游：必打卡的10个网红地</h3>
+                        <div class="guide-author">
+                            <div class="author-avatar">王</div>
+                            <span class="author-name">城市探索者</span>
+                        </div>
+                        <div class="guide-stats">
+                            <span>👁️ 8,234</span>
+                            <span>❤️ 1,567</span>
+                            <span>💬 189</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="guide-card" onclick="window.location.href='guide-detail.html?id=4'">
+                    <div class="guide-image" style="background-image: url('https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&h=500&fit=crop');"></div>
+                    <div class="guide-content">
+                        <div class="guide-tags">
+                            <span>北京</span>
+                            <span>历史文化</span>
+                            <span>4天3晚</span>
+                        </div>
+                        <h3>北京故宫深度游：穿越600年的紫禁城</h3>
+                        <div class="guide-author">
+                            <div class="author-avatar">赵</div>
+                            <span class="author-name">历史爱好者</span>
+                        </div>
+                        <div class="guide-stats">
+                            <span>👁️ 15,678</span>
+                            <span>❤️ 3,123</span>
+                            <span>💬 423</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="guide-card" onclick="window.location.href='guide-detail.html?id=5'">
+                    <div class="guide-image" style="background-image: url('https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=800&h=500&fit=crop');"></div>
+                    <div class="guide-content">
+                        <div class="guide-tags">
+                            <span>西藏</span>
+                            <span>自驾</span>
+                            <span>10天以上</span>
+                        </div>
+                        <h3>川藏线自驾攻略：最美的风景在路上</h3>
+                        <div class="guide-author">
+                            <div class="author-avatar">陈</div>
+                            <span class="author-name">自驾狂人</span>
+                        </div>
+                        <div class="guide-stats">
+                            <span>👁️ 21,345</span>
+                            <span>❤️ 4,567</span>
+                            <span>💬 589</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="guide-card" onclick="window.location.href='guide-detail.html?id=6'">
+                    <div class="guide-image" style="background-image: url('https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&h=500&fit=crop');"></div>
+                    <div class="guide-content">
+                        <div class="guide-tags">
+                            <span>西安</span>
+                            <span>亲子游</span>
+                            <span>3天2晚</span>
+                        </div>
+                        <h3>西安亲子游：带孩子穿越千年，感受中华文明</h3>
+                        <div class="guide-author">
+                            <div class="author-avatar">刘</div>
+                            <span class="author-name">超级宝妈</span>
+                        </div>
+                        <div class="guide-stats">
+                            <span>👁️ 7,890</span>
+                            <span>❤️ 1,234</span>
+                            <span>💬 167</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>✈️ 旅行攻略</h3>
+                    <p style="color: #b2bec3; margin-top: 15px;">汇集千万旅行爱好者的真实攻略，让你的旅行更加精彩。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>热门分类</h3>
+                    <ul>
+                        <li>自驾游</li>
+                        <li>自由行</li>
+                        <li>美食之旅</li>
+                        <li>亲子游</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>关于我们</h3>
+                    <ul>
+                        <li>公司简介</li>
+                        <li>联系我们</li>
+                        <li>加入我们</li>
+                        <li>用户协议</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>帮助中心</h3>
+                    <ul>
+                        <li>常见问题</li>
+                        <li>发布攻略</li>
+                        <li>意见反馈</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 旅行攻略分享平台. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>登录</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>手机号/邮箱</label>
+                    <input type="text" placeholder="请输入手机号或邮箱">
+                </div>
+                <div class="form-group">
+                    <label>密码</label>
+                    <input type="password" placeholder="请输入密码">
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">登录</button>
+                <p style="text-align: center; margin-top: 15px; color: #666;">
+                    还没有账号？<a href="#" id="switchToRegister" style="color: #667eea;">立即注册</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>注册</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label>手机号</label>
+                    <input type="text" placeholder="请输入手机号">
+                </div>
+                <div class="form-group">
+                    <label>昵称</label>
+                    <input type="text" placeholder="请输入昵称">
+                </div>
+                <div class="form-group">
+                    <label>密码</label>
+                    <input type="password" placeholder="请输入密码">
+                </div>
+                <div class="form-group">
+                    <label>确认密码</label>
+                    <input type="password" placeholder="请再次输入密码">
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">注册</button>
+                <p style="text-align: center; margin-top: 15px; color: #666;">
+                    已有账号？<a href="#" id="switchToLogin" style="color: #667eea;">立即登录</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="publishModal">
+        <div class="modal-content" style="max-width: 600px;">
+            <div class="modal-header">
+                <h2>发布攻略</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <form id="publishForm">
+                <div class="form-group">
+                    <label>攻略标题</label>
+                    <input type="text" placeholder="请输入攻略标题">
+                </div>
+                <div class="form-group">
+                    <label>目的地</label>
+                    <input type="text" placeholder="请输入目的地">
+                </div>
+                <div class="form-group">
+                    <label>攻略内容</label>
+                    <textarea placeholder="分享你的旅行经历..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">发布攻略</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
